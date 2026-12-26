@@ -1,0 +1,28 @@
+:root { --papier: #f0dfb8; --hell: #f8efd9; --tinte: #33211f; --leiste: #6b4634; --rot: #b0301c; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--papier); color: var(--tinte); font: 18px/1.55 Georgia, "Times New Roman", serif; }
+header { background: var(--tinte); color: var(--papier); border-bottom: 8px solid var(--rot); }
+.innen { max-width: 960px; margin: 0 auto; padding: 24px 20px; }
+header .innen { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; }
+header img { width: 88px; height: 88px; }
+header div { flex: 1 1 260px; }
+h1 { margin: 0; font-size: 2.3rem; line-height: 1.1; }
+header p { margin: 4px 0 0; font-size: 1.2rem; }
+h2 { margin: 2.2rem 0 .6rem; color: var(--rot); font-size: 1.5rem; }
+a { color: #8a2413; }
+header a { color: var(--papier); }
+img { max-width: 100%; height: auto; image-rendering: pixelated; }
+main img { display: block; border: 2px solid var(--tinte); }
+figure { margin: 0; }
+figcaption { font-size: .9rem; margin-top: 4px; }
+.gross img { width: 100%; }
+.bilder { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 20px; align-items: start; }
+.bilder img { width: 100%; }
+.knopf { display: inline-block; margin: 4px 8px 4px 0; padding: 10px 18px; background: var(--leiste); color: var(--hell); text-decoration: none; border: 2px solid var(--tinte); }
+.knopf:hover, .knopf:focus { background: var(--rot); }
+.tabelle { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--hell); }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid #d3b884; }
+th { background: #cfa36a; }
+.hinweis { background: var(--hell); border-left: 5px solid var(--rot); padding: 10px 14px; }
+footer { border-top: 2px solid var(--leiste); margin-top: 40px; font-size: .9rem; }

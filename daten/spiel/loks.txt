@@ -1,0 +1,32 @@
+# Lokomotiven, zeitlich geordnet.
+#
+# Bauart, Jahr und Höchsttempo folgen Quellen, siehe docs/phase4-quellen.md.
+# Geschätzt sind das Tempo von wupper und hartmann_1b, das erste Jahr der
+# crampton und die meisten Jahre in der Spalte "Bis". Zugkraft, Preis,
+# Unterhalt und Lebensdauer sind Spielwerte zum Balancieren.
+#
+# Ab, Bis:      Jahre, in denen man die Lok kaufen kann. Strich = ohne Ende
+# Tempo:        km/h auf ebener Strecke
+# Zugkraft:     Tonnen, die sie auf ebener Strecke mit vollem Tempo zieht. Ein voller
+#               Zug wiegt höchstens 80 t, bergauf zählt er je Höhenstufe doppelt:
+#               Mehr als 160 bringt nur etwas, wo es steiler ist.
+# Preis:        Taler
+# Unterhalt:    Taler im Jahr, solange sie neu ist
+# Lebensdauer:  Jahre, danach steigt der Unterhalt stark
+#
+# Die Gegner kaufen die Lok mit dem größten Wert aus Tempo mal Zugkraft. Eine
+# Güterzuglok sollte darin hinter der Schnellzuglok ihrer Zeit bleiben.
+#
+# Zu jedem Namen gehört ein Text, zu wupper zum Beispiel TXT_LOK_WUPPER.
+
+# Name       Ab    Bis   Tempo  Zugkraft  Preis  Unterhalt  Lebensdauer
+wupper       1838  1850  30     60        8000   1500       15
+beuth        1844  1862  42     75        10000  1750       18
+crampton     1853  1869  112    25        13000  2300       18
+hartmann_1b  1862  1878  45     140       11000  1700       22
+borsig_1b    1870  1886  80     90        16000  2500       22
+g_3          1877  1896  45     160       12000  1700       25
+s_1          1885  1898  90     120       19000  2800       25
+s_3          1893  1906  100    150       23000  3300       25
+g_8          1902  -     55     250       16000  2100       25
+p_8          1906  -     100    220       27000  3750       25

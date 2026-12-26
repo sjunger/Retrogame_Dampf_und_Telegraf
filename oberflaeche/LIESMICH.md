@@ -1,0 +1,1 @@
+Fenster, Karte, Eingabe und Texte, gemeinsam für alle Plattformen. Schickt nur Befehle an `kern/` und ändert den Spielzustand nie direkt. Die Plattformen liefern dazu die Zeichenfunktionen aus `eb_zeichnen.h`.

@@ -1,0 +1,63 @@
+@EB_PROJEKT_name_de@: @EB_PROJEKT_beiname_de@
+Version @EB_PROJEKT_version@ für Windows
+(English below)
+
+Voraussetzung: Windows 10 oder 11, 64 Bit. Dies ist eine Testversion.
+
+STARTEN
+
+1. Entpacke die ZIP-Datei zuerst: mit der rechten Maustaste anklicken und
+   "Alle extrahieren" wählen. Direkt aus der ZIP-Datei startet das Spiel nicht.
+2. Öffne den Ordner und starte "@EB_PROJEKT_name_de@" mit einem Doppelklick.
+   Die Datei SDL3.dll muss daneben liegen bleiben.
+
+BEIM ERSTEN START
+
+Windows zeigt vermutlich "Der Computer wurde durch Windows geschützt". Das
+Spiel hat keine Signatur, denn die kostet jedes Jahr Geld. Gib es nur frei,
+wenn du es von der Projektseite hast: Klicke auf "Weitere Informationen" und
+dann auf "Trotzdem ausführen".
+
+SPIELSTÄNDE
+
+Sie liegen in %APPDATA%\@EB_PROJEKT_name_de@
+Diese Zeile kannst du in die Adresszeile des Explorers kopieren. Löschst du
+das Spiel, bleiben sie erhalten. Zum Entfernen des Spiels genügt es, den
+Ordner zu löschen.
+
+Das Handbuch liegt als PDF daneben, die Lizenzen im Ordner "Lizenzen".
+Programm: GPL-3.0-or-later. Grafik, Ton, Texte, Handbuch: CC BY-SA 4.0.
+Copyright @EB_PROJEKT_rechte@
+Quellcode und Rückmeldungen: @EB_PROJEKT_adresse@
+
+
+----------------------------------------------------------------------------
+
+@EB_PROJEKT_name_en@: @EB_PROJEKT_beiname_en@
+Version @EB_PROJEKT_version@ for Windows
+
+Requires Windows 10 or 11, 64-bit. This is a test version.
+
+STARTING
+
+1. Extract the ZIP file first: right-click it and choose "Extract All". The
+   game does not start from inside the ZIP file.
+2. Open the folder and double-click "@EB_PROJEKT_name_de@". That is the German
+   name of the game. The file SDL3.dll must stay next to it.
+
+THE FIRST START
+
+Windows will probably say "Windows protected your PC". The game is not signed
+because that costs money every year. Only allow it if you got it from the
+project page: click "More info" and then "Run anyway".
+
+SAVED GAMES
+
+They are in %APPDATA%\@EB_PROJEKT_name_de@
+You can copy this line into the address bar of File Explorer. They stay there
+if you delete the game. To remove the game, just delete its folder.
+
+The manual is next to the game as a PDF, the licences are in "Lizenzen".
+Program: GPL-3.0-or-later. Graphics, sound, texts, manual: CC BY-SA 4.0.
+Copyright @EB_PROJEKT_rechte@
+Source code and feedback: @EB_PROJEKT_adresse@

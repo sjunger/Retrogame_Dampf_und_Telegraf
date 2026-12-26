@@ -1,0 +1,65 @@
+cmake_minimum_required(VERSION 3.25)
+# Erzeugte Dateien sind in allen Ordnern als solche bekannt
+cmake_policy(SET CMP0118 NEW)
+# Bibliotheken nicht doppelt an den Linker geben
+if(POLICY CMP0156)
+  cmake_policy(SET CMP0156 NEW)
+endif()
+project(eb LANGUAGES C)
+
+set(CMAKE_C_STANDARD 99)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+set(CMAKE_C_EXTENSIONS OFF)
+
+# $<1:...> verhindert Unterordner wie "Release" bei Visual Studio.
+set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "$<1:${CMAKE_BINARY_DIR}>")
+
+option(EB_DESKTOP "Desktop-Programm bauen (braucht SDL3)" ON)
+set(EB_WANDLER "" CACHE PATH "Ordner mit fertigen Wandlern für Builds, deren Programme hier nicht laufen")
+option(EB_SANITIZER "Mit Adress- und Rechenprüfung bauen (langsamer)" OFF)
+
+# Warnungen gelten als Fehler
+add_library(eb_optionen INTERFACE)
+if(MSVC)
+  target_compile_options(eb_optionen INTERFACE /W4 /WX /utf-8)
+else()
+  target_compile_options(eb_optionen INTERFACE -Wall -Wextra -Werror)
+endif()
+if(EB_SANITIZER)
+  if(MSVC)
+    message(FATAL_ERROR "EB_SANITIZER wird nur mit Clang und GCC unterstützt.")
+  endif()
+  set(eb_pruefung -fsanitize=address,undefined -fno-sanitize-recover=all)
+  target_compile_options(eb_optionen INTERFACE ${eb_pruefung} -fno-omit-frame-pointer)
+  target_link_options(eb_optionen INTERFACE ${eb_pruefung})
+endif()
+
+# Name und Version aus daten/projekt.txt lesen
+set(eb_projektdatei "${CMAKE_SOURCE_DIR}/daten/projekt.txt")
+set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${eb_projektdatei}")
+file(STRINGS "${eb_projektdatei}" eb_zeilen ENCODING UTF-8)
+foreach(zeile IN LISTS eb_zeilen)
+  if(zeile MATCHES "^(name_de|name_en|beiname_de|beiname_en|version|kennung|rechte|adresse) *= *(.+)$")
+    set(EB_PROJEKT_${CMAKE_MATCH_1} "${CMAKE_MATCH_2}")
+  endif()
+endforeach()
+foreach(feld name_de name_en beiname_de beiname_en version kennung rechte adresse)
+  if(NOT EB_PROJEKT_${feld})
+    message(FATAL_ERROR "In daten/projekt.txt fehlt die Angabe '${feld}'.")
+  endif()
+endforeach()
+set(EB_ERZEUGT "${CMAKE_BINARY_DIR}/erzeugt")
+configure_file(werkzeuge/eb_projekt.h.in erzeugt/eb_projekt.h @ONLY)
+
+add_subdirectory(kern)
+add_subdirectory(werkzeuge)
+add_subdirectory(oberflaeche)
+
+if(EB_DESKTOP)
+  add_subdirectory(grafik)
+  add_subdirectory(ton)
+  add_subdirectory(plattform/sdl)
+  enable_testing()
+  add_subdirectory(tests)
+  add_subdirectory(handbuch)
+endif()

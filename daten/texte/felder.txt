@@ -1,0 +1,483 @@
+# Liste aller Texte. Jeder Text muss in de.txt und en.txt stehen.
+#
+# Name                  Breite  Zeilen  Beispielwerte
+#
+# Breite:  so viele Punkte hat das Feld im Fenster (Bildschirm: 320 Punkte)
+# Zeilen:  so viele Zeilen passen hinein
+# Beispielwerte: längster möglicher Wert für {1}, {2} usw., ohne Leerzeichen
+#
+# Namen mit _EINS und _MEHR sind Einzahl und Mehrzahl und stehen direkt untereinander.
+
+TXT_TAUSENDERZEICHEN    4       1
+TXT_SPRACHNAME          80      1
+TXT_TITEL               120     1
+TXT_BEINAME             150     1
+TXT_TITEL_GANZ          230     1
+TXT_SPRACHE_WECHSELN    150     1
+TXT_KARTE_SCHIEBEN      300     1
+TXT_BEENDEN             80      1
+TXT_BAHNHOF_BAUEN       100     1
+TXT_GLEIS_BAUEN         100     1
+TXT_TELEGRAF_BAUEN      100     1
+TXT_ABBRECHEN           60      1
+TXT_ORT                 100     1       255     191
+TXT_TICK                100     1       9.999.999
+TXT_TAGE_EINS           90      1       1
+TXT_TAGE_MEHR           90      1       9.999
+TXT_TALER_EINS          120     1       1
+TXT_TALER_MEHR          120     1       -2.147.483.648
+TXT_EBENE               60      1
+TXT_WALD                60      1
+TXT_HUEGEL              60      1
+TXT_BERG                60      1
+TXT_FLUSS               60      1
+TXT_STADT               60      1
+TXT_SCHRIFTPROBE        200     2
+
+# Namen aus daten/spiel/: Waren, Betriebe, Loks
+TXT_WARE_POST                   100     1
+TXT_WARE_PASSAGIERE             100     1
+TXT_WARE_KOHLE                  100     1
+TXT_WARE_EISENERZ               100     1
+TXT_WARE_STAHL                  100     1
+TXT_WARE_WOLLE                  100     1
+TXT_WARE_TEXTILIEN              100     1
+TXT_WARE_GETREIDE               100     1
+TXT_WARE_LEBENSMITTEL           100     1
+TXT_WARE_MASCHINEN              100     1
+TXT_BETRIEB_ZECHE               100     1
+TXT_BETRIEB_ERZGRUBE            100     1
+TXT_BETRIEB_SCHAEFEREI          100     1
+TXT_BETRIEB_BAUERNHOF           100     1
+TXT_BETRIEB_HUETTE              100     1
+TXT_BETRIEB_WEBEREI             100     1
+TXT_BETRIEB_MUEHLE              100     1
+TXT_BETRIEB_MASCHINENFABRIK     100     1
+TXT_LOK_WUPPER                  100     1
+TXT_LOK_BEUTH                   100     1
+TXT_LOK_CRAMPTON                100     1
+TXT_LOK_HARTMANN_1B             100     1
+TXT_LOK_BORSIG_1B               100     1
+TXT_LOK_G_3                     100     1
+TXT_LOK_S_1                     100     1
+TXT_LOK_S_3                     100     1
+TXT_LOK_G_8                     100     1
+TXT_LOK_P_8                     100     1
+
+# Spielansicht: Leiste oben (Datum, Kasse) und unten
+TXT_DATUM               84      1       30      April   1914
+TXT_MONAT_01            30      1
+TXT_MONAT_02            30      1
+TXT_MONAT_03            30      1
+TXT_MONAT_04            30      1
+TXT_MONAT_05            30      1
+TXT_MONAT_06            30      1
+TXT_MONAT_07            30      1
+TXT_MONAT_08            30      1
+TXT_MONAT_09            30      1
+TXT_MONAT_10            30      1
+TXT_MONAT_11            30      1
+TXT_MONAT_12            30      1
+TXT_SPRACHE_KURZ        16      1
+TXT_EINWOHNER           200     1       Schwarzbrück    9.999.999
+TXT_TASTEN              300     1
+
+# Städte der Karte, zu jedem Namen in daten/karte/staedte.txt einer
+TXT_STADTNAME_KOELN             80      1
+TXT_STADTNAME_AACHEN            80      1
+TXT_STADTNAME_ELBERFELD_BARMEN  80      1
+TXT_STADTNAME_KASSEL            80      1
+TXT_STADTNAME_KREFELD           80      1
+TXT_STADTNAME_DUESSELDORF       80      1
+TXT_STADTNAME_MUENSTER          80      1
+TXT_STADTNAME_KOBLENZ           80      1
+TXT_STADTNAME_BONN              80      1
+TXT_STADTNAME_WESEL             80      1
+TXT_STADTNAME_DORTMUND          80      1
+TXT_STADTNAME_ISERLOHN          80      1
+TXT_STADTNAME_DUEREN            80      1
+TXT_STADTNAME_SOLINGEN          80      1
+TXT_STADTNAME_SOEST             80      1
+TXT_STADTNAME_KLEVE             80      1
+TXT_STADTNAME_PADERBORN         80      1
+TXT_STADTNAME_MARBURG           80      1
+TXT_STADTNAME_DUISBURG          80      1
+TXT_STADTNAME_BIELEFELD         80      1
+TXT_STADTNAME_ESSEN             80      1
+TXT_STADTNAME_SIEGEN            80      1
+TXT_STADTNAME_ESCHWEILER        80      1
+TXT_STADTNAME_NEUWIED           80      1
+TXT_STADTNAME_WETZLAR           80      1
+TXT_STADTNAME_HAMM              80      1
+TXT_STADTNAME_BOCHOLT           80      1
+TXT_STADTNAME_HAGEN             80      1
+TXT_STADTNAME_ARNSBERG          80      1
+TXT_STADTNAME_LIPPSTADT         80      1
+TXT_STADTNAME_BOCHUM            80      1
+TXT_STADTNAME_BRILON            80      1
+TXT_STADTNAME_LUEDENSCHEID      80      1
+TXT_STADTNAME_RECKLINGHAUSEN    80      1
+TXT_STADTNAME_WARBURG           80      1
+TXT_STADTNAME_MOENCHENGLADBACH  80      1
+TXT_STADTNAME_MOERS             80      1
+TXT_STADTNAME_GUETERSLOH        80      1
+TXT_STADTNAME_DILLENBURG        80      1
+TXT_STADTNAME_OLPE              80      1
+
+# Bauen: Werkzeuge mit Taste, Hinweise dazu
+TXT_WERKZEUG_0          200     1
+TXT_WERKZEUG_1          200     1
+TXT_WERKZEUG_2          200     1
+TXT_WERKZEUG_3          200     1
+TXT_WERKZEUG_4          200     1
+TXT_WERKZEUG_5          200     1
+TXT_WERKZEUG_6          200     1
+TXT_WERKZEUG_7          200     1
+TXT_WERKZEUG_8          200     1
+TXT_WERKZEUG_9          200     1
+TXT_WERKZEUG_10         200     1
+TXT_HILFE_1             312     1
+TXT_HILFE_2             312     1       9
+TXT_HILFE_3             312     1
+TXT_HILFE_4             312     1
+TXT_HILFE_5             312     1
+TXT_FUER_STADT          200     1       Schwarzbrück    999.999
+TXT_OHNE_STADT          200     1       999.999
+
+# Warum ein Befehl nicht geht, in der Reihenfolge der Ergebnisse aus eb_welt.h
+TXT_GRUND_01            200     1
+TXT_GRUND_02            200     1
+TXT_GRUND_03            200     1
+TXT_GRUND_04            200     1
+TXT_GRUND_05            200     1
+TXT_GRUND_06            200     1
+TXT_GRUND_07            200     1
+TXT_GRUND_08            200     1
+TXT_GRUND_09            200     1       -2.147.483.648
+TXT_GRUND_10            200     1
+TXT_GRUND_11            200     1
+TXT_GRUND_12            200     1
+TXT_GRUND_13            200     1
+TXT_GRUND_14            200     1
+TXT_GRUND_15            200     1
+TXT_GRUND_16            200     1
+TXT_GRUND_17            200     1
+TXT_GRUND_18            200     1
+TXT_GRUND_19            200     1
+TXT_GRUND_20            200     1
+TXT_GRUND_21            200     1
+TXT_GRUND_22            200     1
+TXT_GRUND_23            200     1
+TXT_GRUND_24            200     1
+TXT_GRUND_25            137     1
+TXT_GRUND_26            200     1
+TXT_GRUND_27            200     1       1847
+TXT_GRUND_28            200     1
+TXT_GRUND_29            200     1
+TXT_GRUND_30            137     1
+TXT_GRUND_31            137     1
+TXT_GRUND_32            137     1
+TXT_GRUND_33            137     1
+TXT_GRUND_34            200     1
+
+# Fenster Stadt und Bahnhof
+TXT_KOMMA               4       1
+TXT_REITER_STADT        54      1
+TXT_REITER_BAHNHOF      54      1
+TXT_FENSTER_EINWOHNER   170     1       500.000      100
+TXT_SPALTE_WARE         80      1
+TXT_SPALTE_ANGEBOT      46      1
+TXT_SPALTE_VORRAT       46      1
+TXT_SPALTE_BEDARF       46      1
+TXT_SPALTE_PREIS        44      1
+TXT_SPALTE_ZIEL         80      1
+TXT_SPALTE_ERLOES       46      1
+TXT_ZUEGE_HIER_EINS     290     1       1
+TXT_ZUEGE_HIER_MEHR     290     1       64
+TXT_ERLOES_HINWEIS      290     1
+TXT_BAHNHOF_LEER        290     1
+TXT_KEIN_ZIEL           120     1
+TXT_FENSTER_HILFE       300     1
+
+# Fenster rund um die Züge
+TXT_ZEICHEN_PLUS            13      1
+TXT_ZEICHEN_MINUS           13      1
+TXT_ZEICHEN_ZURUECK         13      1
+TXT_ZEICHEN_VOR             13      1
+TXT_REITER_ZUEGE            54      1
+TXT_REITER_STRECKEN         54      1
+TXT_ZUG_TITEL               162     1       64    Preußische_G_8
+TXT_FAHRPLAN_TITEL          280     1       64
+TXT_SPALTE_ZUG              26      1
+TXT_SPALTE_ZUEGE            26      1
+TXT_SPALTE_STRECKE          120     1
+TXT_SPALTE_GEWINN           80      1
+TXT_SPALTE_VORJAHR          50      1
+TXT_KEINE_ZUEGE             290     1
+TXT_OHNE_FAHRPLAN           150     1
+TXT_BAHNHOF_ORT             96      1       255    191
+TXT_STRECKE                 158     1       Schwarzbrück    Eschenwerth
+TXT_STRECKE_WEITER          175     1       Schwarzbrück    Eschenwerth    4
+TXT_HALT                    96      1       6    Schwarzbrück
+TXT_ZUG_KAUFEN              90      1
+TXT_KAUFEN                  46      1
+TXT_KAUF_BAHNHOF            250     1       Schwarzbrück
+TXT_SPALTE_LOK              50      1
+TXT_SPALTE_TEMPO            40      1
+TXT_SPALTE_ZUGKRAFT         46      1
+TXT_SPALTE_KOSTEN           50      1
+TXT_KAUF_HINWEIS            290     1
+TXT_KASSE_REICHT_NICHT      290     1
+TXT_ZUG_NEU                 290     1
+TXT_ZUSTAND_0               290     1
+TXT_ZUSTAND_1               290     1       Schwarzbrück
+TXT_ZUSTAND_2               290     1       Schwarzbrück
+TXT_ZUSTAND_3               290     1       Schwarzbrück
+TXT_ZUSTAND_4               290     1       Schwarzbrück
+TXT_ZUG_JAHR                290     1       9.999.999    999.999
+TXT_ZUG_GEWINN              290     1       -9.999.999    -9.999.999
+TXT_WAGEN_STAND             290     1       8    128    100
+TXT_WAGEN_KOSTEN            290     1       99.999    128    100
+TXT_WAGEN_UMSTELLEN         92      1
+TXT_AUFTRAG_VERGESSEN       92      1
+TXT_FAHRPLAN_AENDERN        92      1
+TXT_VERKAUFEN               92      1
+TXT_WIRKLICH_VERKAUFEN      92      1
+TXT_VERKAUF_BRINGT          290     1       99.999
+TXT_WARTET_UMSTELLEN        290     1
+TXT_WARTET_VERKAUF          290     1
+TXT_FAHRPLAN_HINWEIS        290     1
+TXT_FERTIG                  92      1
+TXT_LETZTEN_ENTFERNEN       92      1
+TXT_HALT_DOPPELT            290     1
+TXT_HALTE_VOLL              290     1
+TXT_KEIN_GLEIS_HIN          290     1
+TXT_GLEISLUECKE             290     1
+TXT_LOSES_ENDE              290     1
+TXT_FAHRPLAN_KURZ           290     1
+TXT_ZUEGE_HILFE             312     1
+TXT_FAHRPLAN_HILFE          312     1
+
+# Menü, Speichern und Laden
+TXT_WEITERSPIELEN           128     1
+TXT_NEUES_SPIEL             128     1
+TXT_SPEICHERN               128     1
+TXT_LADEN                   128     1
+TXT_SPIEL_BEENDEN           128     1
+TXT_ZURUECK                 92      1
+TXT_LETZTER_STAND           290     1       30.April_1914
+TXT_SPALTE_PLATZ            90      1
+TXT_SPALTE_DATUM            90      1
+TXT_SPALTE_KASSE            50      1
+TXT_PLATZ                   92      1       8
+TXT_PLATZ_AUTO              92      1       3
+TXT_PLATZ_LEER              190     1
+TXT_STAND_1                 190     1
+TXT_STAND_2                 190     1
+TXT_STAND_3                 190     1
+TXT_STAND_4                 190     1
+TXT_UEBERSCHREIBEN          192     1
+TXT_GESPEICHERT             192     1
+TXT_SPEICHERN_FEHLER        192     1
+TXT_NICHT_GESICHERT         290     1
+TXT_UNGESICHERT             290     1
+TXT_DISKETTE_FEHLER         192     1
+TXT_LIEST                   140     1
+TXT_SCHREIBT                140     1
+TXT_AUTO_FEHLER             312     1
+TXT_MENUE_HILFE             312     1
+
+# Zeitung und Hinweise
+TXT_ZEITUNG                 270     1
+TXT_ZEITUNG_DATUM           130     1       1914
+TXT_ABSCHLUSS               150     1       1914
+TXT_ZEILE_PLEITE            288     1
+TXT_ZEILE_WARNUNG           288     1
+TXT_ZEILE_GEWINN            288     1
+TXT_ZEILE_BAU               288     1
+TXT_ZEILE_VERLUST           288     1
+TXT_POSTEN_0                95      1
+TXT_POSTEN_1                95      1
+TXT_POSTEN_2                95      1
+TXT_POSTEN_3                95      1
+TXT_POSTEN_4                95      1
+TXT_POSTEN_5                95      1
+TXT_POSTEN_6                95      1
+TXT_ERGEBNIS                95      1
+TXT_KASSE_JAHRESENDE        95      1
+TXT_BESTER_ZUG              118     1
+TXT_SCHLECHTESTER_ZUG       118     1
+TXT_ZUG_NUMMER              50      1       64
+TXT_NEUE_LOK                118     1
+TXT_WARNUNG_1               290     1
+TXT_WARNUNG_2               192     1
+TXT_PLEITE_1                290     1
+TXT_PLEITE_2                192     1
+TXT_WEITER                  92      1
+TXT_ZUM_MENUE               92      1
+TXT_ZEITUNG_HILFE           312     1
+TXT_HINWEIS_WARTET          290     1       64
+TXT_HINWEIS_OHNE_WEG        290     1       64
+TXT_HINWEIS_LOK             290     1       Preußische_G_8
+TXT_HINWEIS_MINUS           290     1       10
+TXT_HINWEIS_TELEGRAF    290     1
+TXT_HINWEIS_HILFE           200     1
+TXT_KASSE_HILFE             200     1
+
+# Overlays
+TXT_OVERLAY_1               61      1
+TXT_OVERLAY_2               61      1
+TXT_OVERLAY_3               61      1
+TXT_OVERLAY_4           61      1
+TXT_ANGEBOT_TEXT            194     1
+TXT_NACHFRAGE_TEXT          84      1
+TXT_PREIS_1                 54      1
+TXT_PREIS_2                 54      1
+TXT_PREIS_3                 54      1
+TXT_AUSLASTUNG_TEXT         194     1
+TXT_BELEGT_1                54      1
+TXT_BELEGT_2                54      1
+TXT_BELEGT_3                54      1
+TXT_TELEGRAF_TEXT       255     1
+TXT_DRAHT_1             54      1
+TXT_DRAHT_2             54      1       29
+TXT_DRAHT_3             54      1
+TXT_PFEIL_LINKS             10      1
+TXT_PFEIL_RECHTS            10      1
+TXT_STRECKE_BELEGT          150     1       100
+TXT_OVERLAY_HILFE           200     1
+
+# Bank
+TXT_BANK                    150     1
+TXT_KONJUNKTUR              290     1       Hochkonjunktur
+TXT_KONJUNKTUR_0            85      1
+TXT_KONJUNKTUR_1            85      1
+TXT_KONJUNKTUR_2            85      1
+TXT_KONJUNKTUR_3            85      1
+TXT_KONJUNKTUR_4            85      1
+TXT_BANK_PREISE             290     1       120
+TXT_FIRMENWERT              85      1
+TXT_WERT_STRECKE            90      1
+TXT_WERT_ERTRAG             90      1       5
+TXT_WERT_NEUJAHR            85      1
+TXT_ANLEIHEN_KEINE          85      1
+TXT_ANLEIHE_ZEILE           84      1       500.000 8
+TXT_ANLEIHE_ZINSEN          95      1
+TXT_ANLEIHE_MOEGLICH        137     1       20 25.000
+TXT_ANLEIHE_NEU             84      1       8
+TXT_LEIHEN                  46      1
+TXT_TILGEN                  46      1
+TXT_BANK_HILFE              300     1
+TXT_LAGE                    119     1       Hochkonjunktur
+TXT_ZEITUNG_WERT            192     1       -2.000.000.000
+TXT_PREISE_HEUTE            118     1
+TXT_PREISE_VOR_EINS         118     1       1
+TXT_PREISE_VOR_MEHR         118     1       999
+
+# Gegner, siehe eb_spiel_firmenname
+TXT_FIRMA_HAGEDORN                 60      1
+TXT_FIRMA_OSTERLOH                 60      1
+TXT_FIRMA_BRINKMANN                 60      1
+TXT_HINWEIS_BAHNHOF         290     1       Hagedorn Altenbrück
+TXT_HINWEIS_PLEITE          290     1       Hagedorn
+TXT_GEGNER_0                71      1
+TXT_GEGNER_1                71      1
+TXT_GEGNER_2                71      1
+TXT_GEGNER_3                71      1
+# Stärke der Gegner, in der Reihenfolge von EB_STUFE_...
+TXT_STUFE_0                 71      1
+TXT_STUFE_1                 71      1
+TXT_STUFE_2                 71      1
+
+# Börse
+TXT_BOERSE                  54      1
+TXT_BOERSE_REGEL            290     1       100 20
+TXT_BOERSE_HILFE            300     1
+TXT_DEINE_FIRMA             90      1
+TXT_FIRMA_PLEITE            60      1
+TXT_SPALTE_FIRMA            90      1
+TXT_SPALTE_KURS             60      1
+TXT_SPALTE_DEINE            60      1
+TXT_SPALTE_FREI             60      1
+TXT_AKTIONAERE              130     1
+TXT_AKTIONAERE_KEINE        140     1
+TXT_AKTIEN_KAUFEN           137     1
+TXT_AKTIEN_VERKAUFEN        137     1
+TXT_AKTIEN_1                16      1
+TXT_AKTIEN_10               16      1
+TXT_AKTIEN_PREIS            89      1       10 9.999.999
+TXT_EIGENE_SICHER           290     1       50
+TXT_UEBERNAHME_AB           210     1       51
+TXT_UEBERNAHME_PREIS        210     1       99.999.999
+TXT_STRECKEN_PREIS          210     1       999.999
+TXT_UEBERNEHMEN             72      1
+TXT_WERT_AKTIEN             90      1
+TXT_ANLEIHEN_AKTIEN         95      1
+TXT_ZEILE_UEBERNOMMEN       288     1
+TXT_UEBERNOMMEN             290     1       Brinkmann
+TXT_HINWEIS_UEBERNAHME      290     1       Brinkmann Hagedorn
+TXT_HINWEIS_AKTIEN          290     1       Brinkmann 50
+
+# Rangliste und Auswertung
+TXT_RANG                     54      1
+TXT_RANG_STAND               290     1       1880
+TXT_RANG_VERLAUF             150     1       1838
+TXT_RANG_SKALA               135     1       32.000.000
+TXT_RANG_ZIEL                290     1       1880
+TXT_RANG_ERREICHT            290     1       1880 4 4
+TXT_RANG_HILFE               300     1
+TXT_FIRMA_UEBERNOMMEN        90      1
+TXT_ZIEL_TITEL               200     1
+TXT_ZIEL_SIEG                290     1
+TXT_ZIEL_PLATZ               290     1       4 4 Brinkmann
+TXT_ZIEL_ALLEIN              290     1       -2.000.000.000
+TXT_ZIEL_WEITER              180     1
+TXT_ZEITUNG_PLATZ            192     1       4 4
+
+# Szenario
+TXT_SZENARIO                 71      1
+TXT_FREIES_SPIEL             71      1
+TXT_AUFGABEN                 54      1
+TXT_AUFGABEN_PUNKTE          280     1       100 100
+TXT_AUFGABEN_START           180     1
+TXT_AUFGABEN_FUSS            180     1
+TXT_ETAPPE                   185     1       3 1914
+TXT_SPALTE_STAND             50      1
+TXT_SPALTE_PUNKTE            36      1
+TXT_AUFGABE_0                195     1       Düsseldorf Elberfeld-Barmen
+TXT_AUFGABE_1                180     1       24
+TXT_AUFGABE_2                180     1       24
+TXT_AUFGABE_3                180     1       100.000.000
+TXT_AUFGABE_4                232     1
+TXT_AUFGABE_STAND            60      1       40 40
+TXT_AUFGABE_VERPASST         45      1
+TXT_NOTE_0                   180     1
+TXT_NOTE_1                   180     1
+TXT_NOTE_2                   180     1
+TXT_NOTE_3                   180     1
+TXT_HINWEIS_AUFGABE          290     1       10.000.000_Taler
+TXT_HINWEIS_EREIGNIS         290     1       Aufschwung_überall
+TXT_EREIGNIS_REVOLUTION      222     1
+TXT_EREIGNIS_BOCHUMER_VEREIN 222     1
+TXT_EREIGNIS_WELTKRISE       222     1
+TXT_EREIGNIS_ROEHRENWERK     222     1
+TXT_EREIGNIS_GUSSSTAHL       222     1
+TXT_EREIGNIS_NAEHMASCHINEN   222     1
+TXT_EREIGNIS_KAISERREICH     222     1
+TXT_EREIGNIS_GRUENDERJAHRE   222     1
+TXT_EREIGNIS_GRUENDERKRACH   222     1
+TXT_EREIGNIS_STAATSBAHN      222     1
+TXT_EREIGNIS_AUFSCHWUNG      222     1
+TXT_EREIGNIS_FLAUTE          222     1
+TXT_EREIGNIS_AUSSTELLUNG     222     1
+TXT_EREIGNIS_ZECHE_MOERS     222     1
+TXT_EREIGNIS_ZECHE_RADBOD    222     1
+TXT_EREIGNIS_RUECKSCHLAG     222     1
+
+# Ton
+TXT_LAUTSTAERKE              66      1
+
+# Amiga mit 256 Farben: Meldungen vor dem Start, in der Schrift des Betriebssystems
+TXT_OHNE_AGA                 320     3
+TXT_STARTET_NICHT            320     2
+TXT_EINGABETASTE             320     1

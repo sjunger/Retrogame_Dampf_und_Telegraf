@@ -1,0 +1,7 @@
+# Build-Ergebnisse
+/bau/
+# macOS
+.DS_Store
+# ROMs gehören nicht ins Repository
+*.rom
+*.ROM

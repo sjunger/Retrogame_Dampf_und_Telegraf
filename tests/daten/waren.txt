@@ -1,0 +1,25 @@
+# FESTER DATENSATZ FÜR DIE TESTS, nicht zum Balancieren. Eine Änderung hier
+# verändert die Referenz-Prüfsummen. Die Werte des Spiels: daten/spiel/
+
+# Waren. Alle Werte sind Startwerte zum Balancieren.
+#
+# Preis:      Taler je Wagenladung, wenn Vorrat und Bedarf ausgeglichen sind
+# Verlust:    so viel Prozent des Wertes gehen je 10 Tage Fahrt verloren
+# Wagenpreis: Taler für einen Wagen dieser Ware
+# Gewicht:    Tonnen eines beladenen Wagens
+# Erzeugt:    Wagenladungen im Monat je 10000 Einwohner, die auf den Zug warten
+# Verbraucht: Wagenladungen im Monat je 10000 Einwohner. Betriebe kommen dazu.
+#
+# Zu jedem Namen gehört ein Text, zu kohle zum Beispiel TXT_WARE_KOHLE.
+
+# Name          Preis   Verlust  Wagenpreis  Gewicht  Erzeugt  Verbraucht
+post            900     20       600         8        6        6
+passagiere      700     15       900         10       10       10
+kohle           250     0        400         15       0        4
+eisenerz        280     0        400         16       0        0
+stahl           650     1        450         16       0        0
+wolle           450     2        400         8        0        0
+textilien       800     3        500         9        0        2
+getreide        350     4        400         12       0        0
+lebensmittel    600     8        500         12       0        4
+maschinen       1100    1        550         14       0        1

@@ -1,0 +1,172 @@
+# FESTER DATENSATZ FÜR DIE TESTS, nicht zum Balancieren. Eine Änderung hier
+# verändert die Referenz-Prüfsummen. Die Werte des Spiels: daten/spiel/
+
+# Einzelne Werte. Alles in Talern, wenn nichts anderes dabeisteht.
+# Alle Werte sind Startwerte zum Balancieren.
+
+# Zeitraum des Spiels
+startjahr           = 1838
+endjahr             = 1914
+
+# Am 1. Januar dieses Jahres gewinnt die Firma mit dem höchsten Firmenwert.
+# Danach kann man weiterspielen.
+# Hier früh, damit auch der kurze Prüflauf über zehn Jahre es erreicht.
+zieljahr            = 1845
+
+# Geld einer neuen Firma
+startkapital        = 2000000
+
+# Gleisbau, je Feld und Gelände. Ein schräges Stück kostet das 1,4-fache.
+gleis_ebene         = 400
+gleis_wald          = 500
+gleis_huegel        = 800
+gleis_berg          = 2000
+gleis_fluss         = 3000
+gleis_stadt         = 1500
+
+# Gleis abreißen, je Feld
+gleis_abriss        = 50
+
+# Unterhalt im Jahr, je Feld Gleis
+gleis_unterhalt     = 10
+
+# Bahnhof: Bau, Unterhalt im Jahr, Abriss
+bahnhof             = 5000
+bahnhof_unterhalt   = 300
+bahnhof_abriss      = 500
+
+# Signal an einem Ende einer Ausweichstelle: Bau, Abriss. Das zweite Gleis kostet extra
+ausweichstelle        = 250
+ausweichstelle_abriss = 50
+
+# Zugtempo: So viele 1/256 Feld fährt ein Zug je Tick und je km/h
+tempo_massstab      = 4
+
+# Steigung: Je Höhenstufe aufwärts wirkt die Last um so viel Prozent schwerer.
+# Was die Lok nicht mehr voll zieht, macht den Zug langsamer.
+steigung            = 100
+
+# Aufenthalt je planmäßigem Halt, in Tagen
+aufenthalt          = 2
+
+# Verkauf eines Zuges: so viel Prozent des Wertes gibt es zurück. Eine Lok
+# verliert ihren Wert gleichmäßig bis zum Ende der Lebensdauer.
+zug_verkauf         = 50
+
+# Ein leerer Wagen wiegt so viel Prozent eines beladenen
+leergewicht         = 40
+
+# Ein Bahnhof bedient die Stadt, die höchstens so viele Felder entfernt ist
+einzugsgebiet       = 3
+
+# So viele Monate Erzeugung warten höchstens auf Abholung, dann ruht der Betrieb
+lager_monate        = 3
+
+# Fuhrwerke und Postkutschen bringen ohne Bahn jeden Monat zwischen 0 und so
+# viel Prozent des Bedarfs
+fuhrwerke           = 60
+
+# Eine Stadt wächst, wenn mehr als so viel Prozent des Bedarfs gedeckt sind
+wachstum_ab         = 50
+
+# Wachstum im Monat bei voller Versorgung, in Hundertstel Prozent
+wachstum            = 25
+
+# Rückgang im Monat, wenn ein Jahr lang kein Zug mehr da war, in Hundertstel Prozent
+schrumpfen          = 5
+
+# Erlös: Bei so vielen Feldern zwischen den Städten gibt es den vollen Preis,
+# auf kürzeren Wegen weniger, auf längeren mehr
+entfernung          = 40
+
+# Mehr als so viel Prozent des Preises gibt es auch auf weiten Wegen nicht
+entfernung_max      = 200
+
+# Alterung: So viel Prozent mehr Unterhalt kostet eine Lok am Ende ihrer
+# Lebensdauer, und so viel Prozent kommen danach jedes Jahr dazu
+alterung            = 100
+alterung_danach     = 50
+
+# Unterhalt im Jahr, je Wagen
+wagen_unterhalt     = 50
+
+# Zinsen im Jahr auf Schulden, in Prozent
+schuldzins          = 10
+
+# Anleihen: Betrag je Stück. Höchstens so viel Prozent des Firmenwerts kann man
+# leihen, die schon ausgegebenen mitgezählt
+anleihe             = 25000
+anleihe_rahmen      = 50
+
+# Zins im Jahr bei normaler Konjunktur, und um so viel Prozent sinkt er mit
+# jeder besseren Stufe und steigt mit jeder schlechteren. Er gilt für neue Anleihen.
+anleihe_zins        = 6
+anleihe_zinsstufe   = 1
+
+# Konjunktur: fünf Stufen von Krise bis Hochkonjunktur. Je Stufe zahlen die
+# Städte so viel Prozent mehr oder weniger als normal
+konjunktur_stufe    = 10
+
+# So viel Prozent wahrscheinlich ist zu Neujahr der nächste Schritt, und so
+# wahrscheinlich dreht stattdessen der Trend vorzeitig
+konjunktur_wechsel  = 60
+konjunktur_umkehr   = 15
+
+# Firmenwert: Kasse, Verkaufswert der Züge, so viel Prozent der Baukosten von
+# Gleis (in der Ebene) und Bahnhöfen und so viele Jahresgewinne, ohne Anleihen
+wert_strecke        = 50
+wert_ertrag         = 5
+
+# Postkutsche: so viele Tage je Feld braucht sie von einer Stadt zum nächsten
+# eigenen Bahnhof in einer anderen Stadt. Sie bringt die Preise.
+postkutsche         = 1
+
+# Telegraf: ab diesem Jahr lassen sich Leitungen bauen (Belege: docs/telegraf.md)
+telegraf_ab         = 1838
+
+# Leitung, Bau je Feld: entlang eigener Gleise, querfeldein
+leitung_gleis       = 40
+leitung_feld        = 120
+
+# Auf Strecken mit Leitung darf ein Zug dem vorigen folgen. So viele Felder
+# bleiben mindestens frei.
+telegraf_abstand    = 6
+
+# Ist ein Gegner pleite, kosten seine Gleise und Bahnhöfe zusammen so viel
+# Prozent der Baukosten (Gleis wie in der Ebene)
+uebernahme          = 25
+
+# Wie stark die Gegner sind, wählt man im Startmenü. Startkapital, Preise und
+# alle Regeln sind auf jeder Stufe gleich.
+#
+# beginn: So viele Tage nach Spielbeginn fangen sie an zu planen (360 = ein Jahr)
+# pause:  So viele Tage liegen zwischen zwei Vorhaben. Alle Gegner kommen reihum
+#         dran. Auf "schwer" muss sie am kürzesten sein.
+# zuege:  So viele Züge darf jeder höchstens haben. Der Rest der 64 gehört dem
+#         Spieler.
+# aktien: 0 = Sie kaufen nur eigene, 1 = auch die anderer Gegner,
+#         2 = auch deine, dann können sie dich übernehmen
+beginn_leicht       = 720
+pause_leicht        = 360
+zuege_leicht        = 4
+aktien_leicht       = 0
+
+beginn_mittel       = 360
+pause_mittel        = 180
+zuege_mittel        = 6
+aktien_mittel       = 1
+
+beginn_schwer       = 0
+pause_schwer        = 20
+zuege_schwer        = 16
+aktien_schwer       = 2
+
+# Börse: So viele Aktien einer Firma darf man im Jahr höchstens kaufen. Jede
+# Firma hat 100, ab 51 ist eine Übernahme möglich.
+aktien_jahr         = 20
+
+# Spesen auf jeden Kauf und Verkauf, in Prozent
+spesen              = 5
+
+# So viel Prozent des Betriebsgewinns zahlt jede Firma zu Neujahr als Dividende
+dividende           = 10

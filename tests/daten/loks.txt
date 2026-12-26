@@ -1,0 +1,23 @@
+# FESTER DATENSATZ FÜR DIE TESTS, nicht zum Balancieren. Eine Änderung hier
+# verändert die Referenz-Prüfsummen. Die Werte des Spiels: daten/spiel/
+
+# Lokomotiven.
+#
+# ACHTUNG: Alle Loks und Zahlen sind ERFUNDENE TESTWERTE. Echte Bauarten und
+# Jahreszahlen kommen erst hinein, wenn sie anhand von Quellen geprüft sind.
+#
+# Ab, Bis:      Jahre, in denen man die Lok kaufen kann. Strich = ohne Ende
+# Tempo:        km/h auf ebener Strecke
+# Zugkraft:     Tonnen, die sie auf ebener Strecke mit vollem Tempo zieht
+# Preis:        Taler
+# Unterhalt:    Taler im Jahr, solange sie neu ist
+# Lebensdauer:  Jahre, danach steigt der Unterhalt stark
+#
+# Zu jedem Namen gehört ein Text, zu test_a zum Beispiel TXT_LOK_TEST_A.
+
+# Name    Ab    Bis   Tempo  Zugkraft  Preis  Unterhalt  Lebensdauer
+test_a    1838  1860  30     60        8000   600        15
+test_b    1848  1875  45     80        10000  700        18
+test_c    1862  1895  60     120       14000  900        20
+test_d    1880  -     75     180       19000  1100       25
+test_e    1900  -     100    220       27000  1500       25

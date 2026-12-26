@@ -1,0 +1,295 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 25,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "desktop",
+      "displayName": "Desktop",
+      "binaryDir": "${sourceDir}/bau/desktop",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    {
+      "name": "pruefen",
+      "displayName": "Desktop mit Adress- und Rechenprüfung",
+      "binaryDir": "${sourceDir}/bau/pruefen",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "EB_SANITIZER": "ON"
+      }
+    },
+    {
+      "name": "daten",
+      "displayName": "Nur Texte und Schrift umwandeln, ohne SDL3",
+      "binaryDir": "${sourceDir}/bau/daten",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "EB_DESKTOP": "OFF"
+      }
+    },
+    {
+      "name": "mac",
+      "displayName": "Mac-Paket, für Apple-Chips und Intel",
+      "binaryDir": "${sourceDir}/bau/mac",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_OSX_ARCHITECTURES": "arm64;x86_64",
+        "CMAKE_OSX_DEPLOYMENT_TARGET": "12.0",
+        "CMAKE_C_FLAGS": "-ffile-prefix-map=${sourceDir}/=",
+        "CMAKE_PREFIX_PATH": "${sourceDir}/bau/fremd/SDL3-mac"
+      }
+    },
+    {
+      "name": "linux-amd64",
+      "displayName": "Linux AMD64 (im Container)",
+      "binaryDir": "${sourceDir}/bau/linux-amd64",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    {
+      "name": "linux-arm64",
+      "displayName": "Linux ARM64 (im Container)",
+      "binaryDir": "${sourceDir}/bau/linux-arm64",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    {
+      "name": "windows",
+      "displayName": "Windows, mit MinGW gebaut",
+      "binaryDir": "${sourceDir}/bau/windows",
+      "toolchainFile": "${sourceDir}/werkzeuge/windows.cmake",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_PREFIX_PATH": "${sourceDir}/bau/fremd/SDL3-3.4.22/x86_64-w64-mingw32",
+        "EB_WANDLER": "${sourceDir}/bau/daten"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "desktop",
+      "configurePreset": "desktop",
+      "configuration": "Release"
+    },
+    {
+      "name": "pruefen",
+      "configurePreset": "pruefen",
+      "configuration": "Debug"
+    },
+    {
+      "name": "daten",
+      "configurePreset": "daten",
+      "configuration": "Release",
+      "targets": [
+        "eb_daten",
+        "eb_altgrafik_daten",
+        "stdiskette",
+        "amigasymbol",
+        "programmsymbol",
+        "standpruefer",
+        "mitschnitt"
+      ]
+    },
+    {
+      "name": "mac",
+      "configurePreset": "mac",
+      "configuration": "Release"
+    },
+    {
+      "name": "linux-amd64",
+      "configurePreset": "linux-amd64",
+      "configuration": "Release"
+    },
+    {
+      "name": "linux-arm64",
+      "configurePreset": "linux-arm64",
+      "configuration": "Release"
+    },
+    {
+      "name": "windows",
+      "configurePreset": "windows",
+      "configuration": "Release"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "desktop",
+      "configurePreset": "desktop",
+      "configuration": "Release",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "noTestsAction": "error",
+        "jobs": 4
+      }
+    },
+    {
+      "name": "pruefen",
+      "configurePreset": "pruefen",
+      "configuration": "Debug",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "noTestsAction": "error"
+      }
+    },
+    {
+      "name": "mac",
+      "configurePreset": "mac",
+      "configuration": "Release",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "noTestsAction": "error",
+        "jobs": 6
+      }
+    },
+    {
+      "name": "linux-amd64",
+      "configurePreset": "linux-amd64",
+      "configuration": "Release",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "noTestsAction": "error",
+        "jobs": 4
+      }
+    },
+    {
+      "name": "linux-arm64",
+      "configurePreset": "linux-arm64",
+      "configuration": "Release",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "noTestsAction": "error",
+        "jobs": 4
+      }
+    }
+  ],
+  "workflowPresets": [
+    {
+      "name": "desktop",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "desktop"
+        },
+        {
+          "type": "build",
+          "name": "desktop"
+        },
+        {
+          "type": "test",
+          "name": "desktop"
+        }
+      ]
+    },
+    {
+      "name": "pruefen",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "pruefen"
+        },
+        {
+          "type": "build",
+          "name": "pruefen"
+        },
+        {
+          "type": "test",
+          "name": "pruefen"
+        }
+      ]
+    },
+    {
+      "name": "daten",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "daten"
+        },
+        {
+          "type": "build",
+          "name": "daten"
+        }
+      ]
+    },
+    {
+      "name": "mac",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "mac"
+        },
+        {
+          "type": "build",
+          "name": "mac"
+        },
+        {
+          "type": "test",
+          "name": "mac"
+        }
+      ]
+    },
+    {
+      "name": "linux-amd64",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "linux-amd64"
+        },
+        {
+          "type": "build",
+          "name": "linux-amd64"
+        },
+        {
+          "type": "test",
+          "name": "linux-amd64"
+        }
+      ]
+    },
+    {
+      "name": "linux-arm64",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "linux-arm64"
+        },
+        {
+          "type": "build",
+          "name": "linux-arm64"
+        },
+        {
+          "type": "test",
+          "name": "linux-arm64"
+        }
+      ]
+    },
+    {
+      "name": "windows",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "windows"
+        },
+        {
+          "type": "build",
+          "name": "windows"
+        }
+      ]
+    }
+  ]
+}

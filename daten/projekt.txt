@@ -1,0 +1,12 @@
+# Name und Version des Spiels. Einzige Stelle, an der der Name für das Programm steht.
+name_de = Dampf & Telegraf
+name_en = Steam & Telegraph
+# Beiname dieser Ausgabe. Steht im Titel, nicht in Datei- und Ordnernamen
+beiname_de = Rhein und Ruhr
+beiname_en = Rhine and Ruhr
+version = 0.9
+# Für Dateinamen der Pakete und als Kennung der Mac-App: nur Kleinbuchstaben, Ziffern, Striche
+kennung = dampf-und-telegraf
+# Copyright und Projektseite, stehen in Paketen, Handbuch und auf der Projektseite
+rechte = 2026 Stefan Junger
+adresse = https://github.com/sjunger/Retrogame_Dampf_und_Telegraf

@@ -1,0 +1,77 @@
+@EB_PROJEKT_name_de@: @EB_PROJEKT_beiname_de@
+Version @EB_PROJEKT_version@ für macOS
+(English below)
+
+Voraussetzung: macOS @CMAKE_OSX_DEPLOYMENT_TARGET@ oder neuer, Mac mit Apple-Chip oder
+Intel-Prozessor. Dies ist eine Testversion.
+
+INSTALLIEREN
+
+1. Ziehe das Spiel auf den Ordner "Applications" daneben.
+2. Öffne den Ordner "Programme" und starte das Spiel mit einem Doppelklick.
+
+BEIM ERSTEN START
+
+macOS meldet, dass es das Spiel nicht überprüfen kann, und startet es nicht.
+Das Spiel ist nicht bei Apple angemeldet, denn das kostet jedes Jahr Geld.
+Gib es nur frei, wenn du es von der Projektseite hast.
+
+1. Schließe die Meldung mit "Fertig". Nicht in den Papierkorb legen.
+2. Öffne die Systemeinstellungen, dort "Datenschutz & Sicherheit".
+3. Weiter unten steht der Name des Spiels. Klicke auf "Dennoch öffnen" und
+   bestätige mit deinem Passwort oder Touch ID.
+
+Das ist nur einmal nötig. In älteren Versionen von macOS heißen die Knöpfe
+etwas anders. Dort geht es auch so: das Spiel mit der rechten Maustaste oder
+gedrückter Ctrl-Taste anklicken und "Öffnen" wählen.
+
+SPIELSTÄNDE
+
+Sie liegen in deinem Benutzerordner unter
+Library/Application Support/@EB_PROJEKT_name_de@
+Löschst du das Spiel, bleiben sie erhalten.
+
+Das Handbuch liegt als PDF daneben, die Lizenzen im Ordner "Lizenzen".
+Programm: GPL-3.0-or-later. Grafik, Ton, Texte, Handbuch: CC BY-SA 4.0.
+Copyright @EB_PROJEKT_rechte@
+Quellcode und Rückmeldungen: @EB_PROJEKT_adresse@
+
+
+----------------------------------------------------------------------------
+
+@EB_PROJEKT_name_en@: @EB_PROJEKT_beiname_en@
+Version @EB_PROJEKT_version@ for macOS
+
+Requires macOS @CMAKE_OSX_DEPLOYMENT_TARGET@ or later, on a Mac with Apple silicon or an Intel
+processor. This is a test version.
+
+INSTALLING
+
+1. Drag the game onto the "Applications" folder next to it.
+2. Open the "Applications" folder and double-click the game.
+
+THE FIRST START
+
+macOS says that it cannot verify the game and does not start it. The game is
+not registered with Apple because that costs money every year. Only allow it
+if you got it from the project page.
+
+1. Close the message with "Done". Do not move the game to the Trash.
+2. Open System Settings and choose "Privacy & Security".
+3. Further down you will find the name of the game. Click "Open Anyway" and
+   confirm with your password or Touch ID.
+
+You only need to do this once. In older versions of macOS the buttons have
+slightly different names. There you can also right-click or Control-click the
+game and choose "Open".
+
+SAVED GAMES
+
+They are in your home folder under
+Library/Application Support/@EB_PROJEKT_name_de@
+They stay there if you delete the game.
+
+The manual is next to the game as a PDF, the licences are in "Lizenzen".
+Program: GPL-3.0-or-later. Graphics, sound, texts, manual: CC BY-SA 4.0.
+Copyright @EB_PROJEKT_rechte@
+Source code and feedback: @EB_PROJEKT_adresse@

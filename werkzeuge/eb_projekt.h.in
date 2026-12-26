@@ -1,0 +1,13 @@
+/* Automatisch aus daten/projekt.txt erzeugt. Nicht von Hand ändern. */
+#ifndef EB_PROJEKT_H
+#define EB_PROJEKT_H
+
+#define EB_NAME_DE "@EB_PROJEKT_name_de@"
+#define EB_NAME_EN "@EB_PROJEKT_name_en@"
+/* Mit Beiname, für Titelzeilen. Ordner für Spielstände heißen ohne ihn */
+#define EB_TITEL_DE EB_NAME_DE ": @EB_PROJEKT_beiname_de@"
+#define EB_TITEL_EN EB_NAME_EN ": @EB_PROJEKT_beiname_en@"
+#define EB_VERSION "@EB_PROJEKT_version@"
+#define EB_KENNUNG "@EB_PROJEKT_kennung@"
+
+#endif

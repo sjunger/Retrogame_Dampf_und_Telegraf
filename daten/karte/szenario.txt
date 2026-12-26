@@ -1,0 +1,52 @@
+# Szenario "Rhein und Ruhr 1838 bis 1914": Etappen, Aufgaben und Ereignisse.
+#
+# etappe Jahr
+#   Endet am 1. Januar dieses Jahres. Es müssen drei sein.
+#
+# aufgabe Art [Ziel] Punkte
+#   Gehört zur Etappe darüber. Ist sie einmal erfüllt, bleibt sie es.
+#   verbinden Stadt Stadt   eigene Gleise von einer zur anderen
+#   staedte Anzahl          so viele Städte haben einen eigenen Bahnhof
+#   telegraf Anzahl         so viele Städte melden ihre Preise per Leitung
+#   wert Taler              Firmenwert, zählt immer zu Neujahr
+#   erster                  am Ende der Etappe die wertvollste Firma sein
+#
+# ereignis Jahr Name [Wirkung]
+#   Steht in der Zeitung vom 1. Januar dieses Jahres, geschehen ist es meist im
+#   Jahr davor. Höchstens eines je Jahr. Quellen: docs/phase4-quellen.md
+#   konjunktur Stufe Bis    bis zu diesem Jahr geht es auf die Stufe zu
+#                           (0 = Krise, 2 = normal, 4 = Hochkonjunktur)
+#   betrieb Stadt Betrieb   der Betrieb entsteht zusätzlich
+#   Zu jedem Namen gehört ein Text, zu revolution zum Beispiel TXT_EREIGNIS_REVOLUTION.
+
+etappe 1850
+aufgabe verbinden duesseldorf elberfeld_barmen  10
+aufgabe verbinden koeln dortmund                10
+aufgabe staedte 8                               10
+
+etappe 1880
+aufgabe verbinden hagen siegen                  10
+aufgabe telegraf 20                             10
+aufgabe wert 3000000                            15
+
+etappe 1914
+aufgabe staedte 34                              10
+aufgabe wert 15000000                           10
+aufgabe erster                                  15
+
+ereignis 1849 revolution      konjunktur 1 1849
+ereignis 1855 bochumer_verein betrieb bochum huette
+ereignis 1858 weltkrise       konjunktur 0 1859
+ereignis 1861 roehrenwerk     betrieb duesseldorf huette
+ereignis 1864 gussstahl       betrieb essen huette
+ereignis 1868 naehmaschinen   betrieb bielefeld maschinenfabrik
+ereignis 1871 kaiserreich
+ereignis 1872 gruenderjahre   konjunktur 4 1873
+ereignis 1874 gruenderkrach   konjunktur 0 1877
+ereignis 1880 staatsbahn
+ereignis 1896 aufschwung      konjunktur 4 1899
+ereignis 1901 flaute          konjunktur 1 1902
+ereignis 1903 ausstellung
+ereignis 1905 zeche_moers     betrieb moers zeche
+ereignis 1906 zeche_radbod    betrieb hamm zeche
+ereignis 1908 rueckschlag     konjunktur 1 1908

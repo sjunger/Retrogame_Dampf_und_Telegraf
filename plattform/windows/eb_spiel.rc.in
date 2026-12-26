@@ -1,0 +1,29 @@
+/* Symbol und Angaben, die Windows unter "Eigenschaften, Details" zeigt */
+#include <winver.h>
+
+1 ICON "@EB_ERZEUGT@/symbol.ico"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION @EB_VERSION_ZAHLEN@
+PRODUCTVERSION @EB_VERSION_ZAHLEN@
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "000004B0"
+        BEGIN
+            VALUE "FileDescription", "@EB_PROJEKT_name_de@: @EB_PROJEKT_beiname_de@"
+            VALUE "FileVersion", "@EB_PROJEKT_version@"
+            VALUE "InternalName", "@EB_PROJEKT_kennung@"
+            VALUE "LegalCopyright", "Copyright @EB_PROJEKT_rechte@. GPL-3.0-or-later, CC BY-SA 4.0"
+            VALUE "OriginalFilename", "@EB_PROJEKT_name_de@.exe"
+            VALUE "ProductName", "@EB_PROJEKT_name_de@"
+            VALUE "ProductVersion", "@EB_PROJEKT_version@"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0000, 0x04B0
+    END
+END

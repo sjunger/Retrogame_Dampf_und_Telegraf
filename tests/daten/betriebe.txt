@@ -1,0 +1,20 @@
+# FESTER DATENSATZ FÜR DIE TESTS, nicht zum Balancieren. Eine Änderung hier
+# verändert die Referenz-Prüfsummen. Die Werte des Spiels: daten/spiel/
+
+# Betriebe. Alle Werte sind Startwerte zum Balancieren.
+#
+# Links vom Pfeil steht, was ein Betrieb verbraucht (höchstens zwei Waren),
+# rechts, was er herstellt. Die Zahl hinter dem Stern sind Wagenladungen je
+# Monat bei voller Auslastung. Ein Strich heißt: braucht nichts.
+#
+# Zu jedem Namen gehört ein Text, zu zeche zum Beispiel TXT_BETRIEB_ZECHE.
+
+# Name            Verbraucht               Stellt her
+zeche             -                     >  kohle*6
+erzgrube          -                     >  eisenerz*4
+schaeferei        -                     >  wolle*3
+bauernhof         -                     >  getreide*4
+huette            kohle*4 eisenerz*4    >  stahl*4
+weberei           wolle*3               >  textilien*2
+muehle            getreide*4            >  lebensmittel*3
+maschinenfabrik   stahl*3               >  maschinen*2

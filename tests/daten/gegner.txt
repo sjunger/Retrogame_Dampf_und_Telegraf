@@ -1,0 +1,25 @@
+# FESTER DATENSATZ FÜR DIE TESTS, nicht zum Balancieren. Eine Änderung hier
+# verändert die Referenz-Prüfsummen. Die Werte des Spiels: daten/spiel/
+
+# Die drei Gegner. Wer nur einen wählt, spielt gegen den ersten, und so weiter.
+#
+# Reserve:    Taler, die er immer in der Kasse behält
+# Tilgen:     Taler in der Kasse, ab denen er Anleihen zurückzahlt
+# Jahre:      so schnell muss sich eine Ausgabe lohnen. Mehr = er wagt mehr.
+# Zins:       teurer als so viel Prozent leiht er nicht. 0 = nie zum Bauen
+# Modern:     so alt muss eine Lok sein, bevor er sie durch eine bessere ersetzt
+# Einwohner:  so viel Prozent zählt für ihn der Erlös aus Post und Passagieren
+# Fracht:     ebenso für alles, was Betriebe herstellen. 100 = wie er wirklich ist
+# Börse:      Taler in der Kasse, ab denen er Aktien kauft
+# Eigene:     so viele eigene Aktien will er haben, höchstens 50. Das schützt ihn.
+# Anteil:     so viele Aktien einer anderen Firma kauft er. Über 50 = er übernimmt sie
+#
+# Der erste setzt auf Post und Passagiere, der zweite auf Fracht, der dritte
+# baut schnell und mit geliehenem Geld.
+#
+# Zu jedem Namen gehört ein Text, zu hagedorn zum Beispiel TXT_FIRMA_HAGEDORN.
+
+# Name      Reserve  Tilgen   Jahre  Zins  Modern  Einwohner  Fracht  Börse    Eigene  Anteil
+hagedorn    5000     100000   8      6     8       100        50      150000   50      20
+osterloh    5000     100000   8      6     8       50         120     200000   30      0
+brinkmann   1000     400000   20     9     4       100        100     100000   0       100

@@ -1,0 +1,17 @@
+# Betriebe. Alle Werte sind Startwerte zum Balancieren.
+#
+# Links vom Pfeil steht, was ein Betrieb verbraucht (höchstens zwei Waren),
+# rechts, was er herstellt. Die Zahl hinter dem Stern sind Wagenladungen je
+# Monat bei voller Auslastung. Ein Strich heißt: braucht nichts.
+#
+# Zu jedem Namen gehört ein Text, zu zeche zum Beispiel TXT_BETRIEB_ZECHE.
+
+# Name            Verbraucht               Stellt her
+zeche             -                     >  kohle*9
+erzgrube          -                     >  eisenerz*7
+schaeferei        -                     >  wolle*6
+bauernhof         -                     >  getreide*7
+huette            kohle*6 eisenerz*6    >  stahl*7
+weberei           wolle*5               >  textilien*4
+muehle            getreide*6            >  lebensmittel*5
+maschinenfabrik   stahl*5               >  maschinen*4

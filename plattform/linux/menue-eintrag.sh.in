@@ -1,0 +1,41 @@
+#!/bin/sh
+# Trägt das Spiel ins Menü des Desktops ein, nur für den angemeldeten Benutzer:
+#   ./menue-eintrag.sh
+#   ./menue-eintrag.sh entfernen
+# Adds the game to the desktop menu for the current user. "entfernen" removes it.
+set -eu
+kennung="@EB_PROJEKT_kennung@"
+ordner=$(cd "$(dirname "$0")" && pwd)
+daten="${XDG_DATA_HOME:-$HOME/.local/share}"
+eintrag="$daten/applications/$kennung.desktop"
+symbol="$daten/icons/hicolor/256x256/apps/$kennung.png"
+
+if [ "${1:-}" = entfernen ]; then
+    rm -f "$eintrag" "$symbol"
+    echo "Entfernt / Removed: $eintrag"
+    exit 0
+fi
+# Diese Zeichen haben in der Datei eine eigene Bedeutung
+case "$ordner" in
+    *[\"\`\$\\%]*)
+        echo "Der Name des Ordners darf keines dieser Zeichen enthalten: \" \` \$ \\ %" >&2
+        echo "The folder name must not contain any of these characters: \" \` \$ \\ %" >&2
+        exit 1 ;;
+esac
+mkdir -p "$daten/applications" "$(dirname "$symbol")"
+cp "$ordner/symbol.png" "$symbol"
+cat > "$eintrag" <<ENDE
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=@EB_PROJEKT_name_en@: @EB_PROJEKT_beiname_en@
+Name[de]=@EB_PROJEKT_name_de@: @EB_PROJEKT_beiname_de@
+Comment=Railway business simulation, 1838 to 1914
+Comment[de]=Eisenbahn-Wirtschaftssimulation, 1838 bis 1914
+Exec="$ordner/$kennung"
+Icon=$symbol
+Terminal=false
+Categories=Game;Simulation;
+StartupWMClass=$kennung
+ENDE
+echo "Eingetragen / Added: $eintrag"

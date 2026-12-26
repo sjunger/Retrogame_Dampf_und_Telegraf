@@ -1,0 +1,66 @@
+@EB_PROJEKT_name_de@: @EB_PROJEKT_beiname_de@
+Version @EB_PROJEKT_version@ für den Amiga, @FARBEN@ Farben
+(English below)
+
+Voraussetzung: @GERAET_DE@
+Dies ist eine Testversion. Sie lief im Emulator, noch nicht auf echten
+Geräten. Rückmeldungen: @EB_PROJEKT_adresse@
+
+VON DISKETTE
+
+1. Schreibe @DISKETTE@ auf eine leere Diskette (880 KB), oder kopiere die
+   Datei auf den USB-Stick deines Gotek oder die Speicherkarte deines
+   Nachbaus. Behalte eine Kopie: Das Spiel speichert auf dieselbe Diskette,
+   sie darf nicht schreibgeschützt sein.
+2. Diskette ins erste Laufwerk, Amiga einschalten. Nach etwa einer halben
+   Minute wählst du die Sprache.
+
+Von Diskette speichert das Spiel nie automatisch. Drücke ab und zu S.
+
+VON FESTPLATTE
+
+Kopiere alles aus dem Ordner "Festplatte" auf die Festplatte oder CF-Karte,
+also den Ordner und die Datei mit der Endung .info daneben. Öffne den Ordner
+auf der Workbench und starte "spiel" mit einem Doppelklick. Dann sichert das
+Spiel auch automatisch.
+
+Startet es nicht, fehlt meist Speicher: andere Programme schließen, zweites
+Laufwerk trennen. Mehr dazu im Handbuch, Kapitel 2 und Anhang.
+
+Programm: GPL-3.0-or-later. Grafik, Ton, Texte, Handbuch: CC BY-SA 4.0.
+Copyright @EB_PROJEKT_rechte@
+Quellcode: @EB_PROJEKT_adresse@
+
+
+----------------------------------------------------------------------------
+
+@EB_PROJEKT_name_en@: @EB_PROJEKT_beiname_en@
+Version @EB_PROJEKT_version@ for the Amiga, @FARBEN@ colours
+
+Requires @GERAET_EN@
+This is a test version. It has run in an emulator, but not yet on real
+machines. Feedback: @EB_PROJEKT_adresse@
+
+FROM FLOPPY DISK
+
+1. Write @DISKETTE@ to an empty disk (880 KB), or copy the file to the USB
+   stick of your Gotek or the memory card of your FPGA machine. Keep a copy:
+   the game saves to the same disk, so it must not be write-protected.
+2. Put the disk into the first drive and switch the Amiga on. After about
+   half a minute you choose the language.
+
+The game never saves automatically to floppy disk. Press S now and then.
+
+FROM HARD DISK
+
+Copy everything from the folder "Festplatte" to your hard disk or CF card,
+that is the folder and the file ending in .info next to it. Open the folder
+on the Workbench and double-click "spiel". The game then also saves
+automatically.
+
+If it does not start, there is usually not enough memory: close other programs
+and unplug the second drive. See chapter 2 and the appendix of the manual.
+
+Program: GPL-3.0-or-later. Graphics, sound, texts, manual: CC BY-SA 4.0.
+Copyright @EB_PROJEKT_rechte@
+Source code: @EB_PROJEKT_adresse@

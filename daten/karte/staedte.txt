@@ -1,0 +1,55 @@
+# Städte der Karte von Rhein und Ruhr.
+#
+# Breite, Länge: Lage in Grad. werkzeuge/karte/rhein_ruhr.py macht daraus die
+#                Felder x und y, im Spiel zählen nur diese beiden.
+# x, y:          Feld auf der Karte, gezählt ab links oben
+# Einwohner:     möglichst nah an 1838, siehe docs/phase4-quellen.md. Geschätzt sind
+#                Münster, Wesel, Dortmund, Düren, Solingen, Kleve, Wetzlar und Olpe.
+# Betriebe:      bis zu drei Namen aus daten/spiel/betriebe.txt, mit Komma
+#                getrennt. Ein Strich heißt: keine.
+#
+# Zu Beginn liegt die Stadt in der Mitte des Bildes, bei der die erste Aufgabe des
+# Szenarios beginnt, siehe szenario.txt.
+# Zu jedem Namen gehört ein Text, zu koeln zum Beispiel TXT_STADTNAME_KOELN.
+
+# Name             Breite  Länge   x    y    Einwohner  Betriebe
+essen              51.458  7.015   77   66   5784       zeche,maschinenfabrik
+koeln              50.940  6.955   73   124  72237      muehle,maschinenfabrik
+aachen             50.775  6.084   12   142  44289      weberei
+elberfeld_barmen   51.258  7.160   88   89   59125      weberei
+kassel             51.317  9.490   250  82   31349      maschinenfabrik
+krefeld            51.333  6.562   46   80   25897      weberei
+duesseldorf        51.226  6.785   61   93   25063      muehle
+muenster           51.963  7.629   120  10   20000      bauernhof
+koblenz            50.357  7.592   117  189  13307      muehle
+bonn               50.734  7.093   83   147  15050      muehle
+wesel              51.659  6.625   51   44   12000      bauernhof
+dortmund           51.514  7.464   109  60   7000       zeche,huette
+iserlohn           51.381  7.696   125  75   10311      maschinenfabrik
+dueren             50.800  6.483   40   140  8000       bauernhof,weberei
+solingen           51.171  7.083   82   98   7000       maschinenfabrik
+soest              51.572  8.108   154  54   8750       bauernhof
+kleve              51.787  6.135   16   30   7000       bauernhof
+paderborn          51.719  8.757   199  37   7895       schaeferei,muehle
+marburg            50.808  8.772   199  138  7719       schaeferei
+duisburg           51.433  6.766   60   69   7005       huette
+bielefeld          52.022  8.535   183  4    6994       weberei
+siegen             50.874  8.024   148  131  6074       erzgrube,huette
+eschweiler         50.821  6.263   25   137  6014       zeche,huette
+neuwied            50.429  7.461   109  180  5653       huette
+wetzlar            50.558  8.504   181  167  4500       erzgrube
+hamm               51.681  7.819   133  42   5151       muehle
+bocholt            51.838  6.615   49   24   4713       weberei
+hagen              51.360  7.475   109  77   4566       huette
+arnsberg           51.397  8.065   151  74   3711       schaeferei
+lippstadt          51.673  8.345   170  43   3982       bauernhof
+bochum             51.480  7.217   91   64   3859       zeche
+brilon             51.395  8.568   186  73   3584       erzgrube,schaeferei
+luedenscheid       51.216  7.634   120  93   3577       maschinenfabrik
+recklinghausen     51.617  7.200   90   49   3319       zeche
+warburg            51.488  9.140   226  63   3255       bauernhof,schaeferei
+moenchengladbach   51.194  6.432   37   96   2775       weberei
+moers              51.452  6.626   50   67   2731       bauernhof
+guetersloh         51.906  8.379   172  17   2729       weberei
+dillenburg         50.740  8.287   166  146  2544       erzgrube
+olpe               51.028  7.843   135  114  1800       erzgrube
