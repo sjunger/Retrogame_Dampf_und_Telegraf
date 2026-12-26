@@ -38,6 +38,11 @@ cmake --workflow --preset desktop
 
 Alles Weitere, auch die anderen Versionen, steht in [docs/entwicklung.md](docs/entwicklung.md). Der Spielkern ist reines C99 und rechnet auf allen Geräten gleich, vom Atari ST bis zum Mac.
 
+## Mitwirkende
+
+- Stefan Junger: Idee, Entscheidungen, Spieltests
+- Claude (KI von Anthropic, mit Claude Code): Programm, Grafik, Ton, Texte und Handbuch
+
 ## Lizenz
 
 Copyright 2026 Stefan Junger
@@ -64,5 +69,7 @@ A free railway business simulation for macOS, Windows, Linux, Amiga and Atari ST
 **Test version:** Windows, Linux, Amiga and Atari ST have been tested automatically or in an emulator, but not on real machines yet. Please report bugs under [Issues](https://github.com/sjunger/Retrogame_Dampf_und_Telegraf/issues), in English or German.
 
 **Build:** see the commands above. The [developer documentation](docs/entwicklung.md), comments and identifiers are in German.
+
+**Credits:** Stefan Junger (idea, decisions, play-testing), Claude, an AI by Anthropic, using Claude Code (program, graphics, sound, texts and manual).
 
 **Licence:** Copyright 2026 Stefan Junger. Program: GPL-3.0-or-later. Graphics, sound, texts and manual: CC BY-SA 4.0. Third-party parts: [DRITTANBIETER.md](DRITTANBIETER.md).
